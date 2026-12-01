@@ -16,7 +16,7 @@ function renderDetail(
 }
 
 const BEFORE_DEADLINE = new Date('2026-11-15T12:00:00+01:00');
-const AFTER_DEADLINE = new Date('2026-12-10T12:00:00+01:00');
+const AFTER_DEADLINE = new Date('2026-12-20T12:00:00+01:00');
 
 describe('<TrainingDetail /> CTA labels', () => {
   it('pilot CTA is disabled (pilot is sold out)', () => {

@@ -72,9 +72,9 @@ describe('priceFor — early-bird', () => {
     expect(p.netCents).toBe(69900);
   });
 
-  it('the basic-jan-27 deadline is exclusive — 1 Dec 00:00 CET is already full price', () => {
-    expect(priceFor('basic-jan-27', new Date('2026-11-30T23:59:59+01:00')).earlyBird).toBe(true);
-    const p = priceFor('basic-jan-27', new Date('2026-12-01T00:00:00+01:00'));
+  it('the basic-jan-27 deadline is exclusive — 15 Dec 00:00 CET is already full price', () => {
+    expect(priceFor('basic-jan-27', new Date('2026-12-14T23:59:59+01:00')).earlyBird).toBe(true);
+    const p = priceFor('basic-jan-27', new Date('2026-12-15T00:00:00+01:00'));
     expect(p.earlyBird).toBe(false);
     expect(p.netCents).toBe(99900);
   });

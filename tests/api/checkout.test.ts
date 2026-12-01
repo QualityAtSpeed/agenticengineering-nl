@@ -53,7 +53,7 @@ describe('POST /api/checkout', () => {
   // pilot, discount-aug-26 and basic-jan-27 are sold out (409), so the bookable
   // happy-path uses basic-jan-27. Pinned after its early-bird deadline for a
   // deterministic full price.
-  const AFTER_DEADLINE = new Date('2026-12-10T12:00:00+01:00');
+  const AFTER_DEADLINE = new Date('2026-12-20T12:00:00+01:00');
   const bookableBody = {
     trainingId: 'basic-jan-27',
     attendees: [{ name: 'Pascal', email: 'pascal@example.com' }],

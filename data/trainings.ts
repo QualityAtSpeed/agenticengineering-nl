@@ -169,7 +169,8 @@ export const trainings: Record<TrainingId, Training> = {
       courseMode: ['online'],
     },
     // CET (+01:00): the deadline falls after the 25 October switch from CEST.
-    earlyBird: { discountPct: 30, deadline: '2026-12-01T00:00:00+01:00' },
+    // Extended by 14 days on 1 December 2026 (was through 30 November).
+    earlyBird: { discountPct: 30, deadline: '2026-12-15T00:00:00+01:00' },
     modules: twoDayCurriculum,
     cohortOf: 'basic',
     deliveryFormats: ['inCompany', 'publicCohort', 'remote'],
