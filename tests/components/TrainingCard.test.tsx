@@ -68,7 +68,7 @@ describe('<TrainingCard />', () => {
 
 describe('<TrainingCard /> — basic-jan-27 early-bird', () => {
   const BEFORE = new Date('2026-11-15T12:00:00+01:00');
-  const AFTER = new Date('2026-12-10T12:00:00+01:00');
+  const AFTER = new Date('2026-12-20T12:00:00+01:00');
 
   function renderBasicJan27(now: Date) {
     return render(

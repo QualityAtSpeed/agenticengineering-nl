@@ -113,7 +113,7 @@ describe('trainings catalogue', () => {
     expect(trainings['basic-nov-26'].soldOut).toBe(true);
   });
 
-  it('basic-jan-27 is the Basic curriculum as a dated cohort with a 30% early-bird until 1 Dec', () => {
+  it('basic-jan-27 is the Basic curriculum as a dated cohort with a 30% early-bird until 15 Dec', () => {
     const jan = trainings['basic-jan-27'];
     expect(jan.durationDays).toBe(2);
     expect(jan.priceEUR).toBe(999);
@@ -121,7 +121,7 @@ describe('trainings catalogue', () => {
     expect(jan.earlyBird).toEqual({
       discountPct: 30,
       // CET (+01:00) — the deadline falls after the 25 Oct DST switch.
-      deadline: '2026-12-01T00:00:00+01:00',
+      deadline: '2026-12-15T00:00:00+01:00',
     });
     expect(jan.soldOut).toBeUndefined();
   });
