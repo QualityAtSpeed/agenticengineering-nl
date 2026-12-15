@@ -301,11 +301,11 @@
       "short": "Skills"
     },
     "plugins-caveman-superpowers": {
-      "title": "Plugins: Caveman & Superpowers",
+      "title": "Plugins: Caveman & Open Design",
       "bullets": [
         "What plugins add on top of a bare agent",
         "Caveman for compact, cheaper communication",
-        "Superpowers: skills that enforce workflows like TDD"
+        "Open Design: create designs and prototypes with your agent"
       ],
       "short": "Plugins"
     },
@@ -385,7 +385,7 @@
       "title": "Lab: your first quality feature",
       "bullets": [
         "End-to-end on a starter repo: brief → tests → code → review",
-        "Put Superpowers skills and quality gates to work on your own changes",
+        "Put skills and quality gates to work on your own changes",
         "Ship with green checks from the first commit"
       ],
       "short": "Quality lab"
