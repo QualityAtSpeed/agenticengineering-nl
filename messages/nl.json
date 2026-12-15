@@ -134,8 +134,6 @@
         "Engineering managers die met hun team meetrainen"
       ],
       "prerequisites": [
-        "Vertrouwd met git en de command line",
-        "Schrijft features in minimaal één taal (TS/Python/Go/etc.)",
         "Eigen laptop of desktop met Claude Code of OpenCode geïnstalleerd, met minimaal een Claude Pro-abonnement"
       ],
       "outcomes": [
@@ -157,8 +155,6 @@
         "Engineering managers die met hun team meetrainen"
       ],
       "prerequisites": [
-        "Vertrouwd met git en de command line",
-        "Schrijft features in minimaal één taal (TS/Python/Go/etc.)",
         "Eigen laptop of desktop met Claude Code of OpenCode geïnstalleerd, met minimaal een Claude Pro-abonnement"
       ],
       "outcomes": [
@@ -180,8 +176,6 @@
         "Engineering managers die met hun team meetrainen"
       ],
       "prerequisites": [
-        "Vertrouwd met git en de command line",
-        "Schrijft features in minimaal één taal (TS/Python/Go/etc.)",
         "Eigen laptop of desktop met Claude Code of OpenCode geïnstalleerd, met minimaal een Claude Pro-abonnement"
       ],
       "outcomes": [
@@ -202,8 +196,6 @@
         "Engineering managers die met hun team meetrainen"
       ],
       "prerequisites": [
-        "Vertrouwd met git en de command line",
-        "Schrijft features in minimaal één taal (TS/Python/Go/etc.)",
         "Eigen laptop of desktop met Claude Code of OpenCode geïnstalleerd, met minimaal een Claude Pro-abonnement"
       ],
       "outcomes": [
@@ -241,8 +233,6 @@
         "Engineering managers die met hun team meetrainen"
       ],
       "prerequisites": [
-        "Vertrouwd met git en de command line",
-        "Schrijft features in minimaal één taal (TS/Python/Go/etc.)",
         "Eigen laptop of desktop met Claude Code of OpenCode geïnstalleerd, met minimaal een Claude Pro-abonnement"
       ],
       "outcomes": [
@@ -641,7 +631,7 @@
       },
       {
         "question": "Welke voorkennis heb ik nodig?",
-        "answer": "Voor de Basic training verwachten we dat je vertrouwd bent met git en de command line en features schrijft in minimaal één taal (TypeScript, Python, Go, etc.). Ervaring met agentic engineering is niet nodig. Je neemt een eigen laptop mee met Claude Code of OpenCode en minimaal een Claude Pro-abonnement. De Advanced training vereist de Basic training of vergelijkbare hands-on ervaring met Claude Code."
+        "answer": "Voor de Basic training is ervaring met agentic engineering niet nodig. Je neemt een eigen laptop mee met Claude Code of OpenCode en minimaal een Claude Pro-abonnement. De Advanced training vereist de Basic training of vergelijkbare hands-on ervaring met Claude Code."
       },
       {
         "question": "Wat kan ik na afloop?",
