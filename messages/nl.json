@@ -301,11 +301,11 @@
       "short": "Skills"
     },
     "plugins-caveman-superpowers": {
-      "title": "Plugins: Caveman & Superpowers",
+      "title": "Plugins: Caveman & Open Design",
       "bullets": [
         "Wat plugins toevoegen bovenop een kale agent",
         "Caveman voor compacte, goedkopere communicatie",
-        "Superpowers: skills die workflows zoals TDD afdwingen"
+        "Open Design: ontwerpen en prototypes maken met je agent"
       ],
       "short": "Plugins"
     },
@@ -421,7 +421,7 @@
       "title": "Lab: je eerste quality-feature",
       "bullets": [
         "End-to-end op een starter repo: brief → tests → code → review",
-        "Zet Superpowers-skills en quality gates in op je eigen wijzigingen",
+        "Zet skills en quality gates in op je eigen wijzigingen",
         "Lever met groene checks vanaf de eerste commit"
       ],
       "short": "Quality-lab"
@@ -457,7 +457,7 @@
       "title": "MCP servers (met Playwright)",
       "bullets": [
         "Wat MCP servers zijn en wanneer je ze inzet",
-        "Bestaande servers koppelen (GitHub, Filesystem, etc.)",
+        "Bestaande servers koppelen (GitHub, mail, CRM, etc.)",
         "Playwright MCP: de agent klikt en test in de browser"
       ],
       "short": "MCP servers"
