@@ -399,7 +399,7 @@
       "title": "MCP servers (with Playwright)",
       "bullets": [
         "What MCP servers are and when to use them",
-        "Connect existing servers (GitHub, Filesystem, etc.)",
+        "Connect existing servers (GitHub, email, CRM, etc.)",
         "Playwright MCP: the agent clicks and tests in the browser"
       ],
       "short": "MCP servers"
