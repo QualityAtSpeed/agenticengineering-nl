@@ -134,8 +134,6 @@
         "Engineering managers training their teams alongside them"
       ],
       "prerequisites": [
-        "Comfortable with git and the command line",
-        "Writes features in at least one language (TS/Python/Go/etc.)",
         "Own laptop or desktop with Claude Code or OpenCode installed, plus at least an active Claude Pro subscription"
       ],
       "outcomes": [
@@ -157,8 +155,6 @@
         "Engineering managers training their teams alongside them"
       ],
       "prerequisites": [
-        "Comfortable with git and the command line",
-        "Writes features in at least one language (TS/Python/Go/etc.)",
         "Own laptop or desktop with Claude Code or OpenCode installed, plus at least an active Claude Pro subscription"
       ],
       "outcomes": [
@@ -180,8 +176,6 @@
         "Engineering managers training their teams alongside them"
       ],
       "prerequisites": [
-        "Comfortable with git and the command line",
-        "Writes features in at least one language (TS/Python/Go/etc.)",
         "Own laptop or desktop with Claude Code or OpenCode installed, plus at least an active Claude Pro subscription"
       ],
       "outcomes": [
@@ -202,8 +196,6 @@
         "Engineering managers training their teams alongside them"
       ],
       "prerequisites": [
-        "Comfortable with git and the command line",
-        "Writes features in at least one language (TS/Python/Go/etc.)",
         "Own laptop or desktop with Claude Code or OpenCode installed, plus at least an active Claude Pro subscription"
       ],
       "outcomes": [
@@ -241,8 +233,6 @@
         "Engineering managers training their teams alongside them"
       ],
       "prerequisites": [
-        "Comfortable with git and the command line",
-        "Writes features in at least one language (TS/Python/Go/etc.)",
         "Own laptop or desktop with Claude Code or OpenCode installed, plus at least an active Claude Pro subscription"
       ],
       "outcomes": [
@@ -637,7 +627,7 @@
       },
       {
         "question": "What prior knowledge do I need?",
-        "answer": "For the Basic training we expect you to be comfortable with git and the command line and to write features in at least one language (TypeScript, Python, Go, etc.). Experience with agentic engineering is not required. Bring your own laptop with Claude Code or OpenCode installed and at least a Claude Pro subscription. The Advanced training requires the Basic training or comparable hands-on experience with Claude Code."
+        "answer": "For the Basic training, experience with agentic engineering is not required. Bring your own laptop with Claude Code or OpenCode installed and at least a Claude Pro subscription. The Advanced training requires the Basic training or comparable hands-on experience with Claude Code."
       },
       {
         "question": "What will I be able to do afterwards?",
