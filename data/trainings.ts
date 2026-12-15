@@ -1,7 +1,7 @@
 import { formatTrainingDateRange } from '@/lib/format-date';
 
 export type ModuleId =
-  // 2-day · Day 1 — fundamentals: from concept to first tooling (11 modules)
+  // 2-day · Day 1 — fundamentals: from concept to first tooling (10 modules)
   | 'agentic-engineering'
   | 'assignment-hobby-page'
   | 'context-architecture'
@@ -12,10 +12,8 @@ export type ModuleId =
   | 'assignment-create-skill'
   | 'using-mcp-servers'
   | 'plugins-caveman-superpowers'
-  | 'harnesses'
-  // 2-day · Day 2 — quality & advanced (11 modules)
+  // 2-day · Day 2 — quality & advanced (10 modules)
   | 'failure-modes-ai-code'
-  | 'test-first-with-agents'
   | 'local-llm'
   | 'subagents'
   | 'hooks-and-quality-gates'
@@ -33,6 +31,8 @@ export type ModuleId =
   | 'capstone-rollout-tabletop'
   // Legacy — retained for i18n + agenda fixtures, not in any current curriculum
   | 'agents-in-sdlc'
+  | 'harnesses'
+  | 'test-first-with-agents'
   | 'context-window-mechanics';
 
 export type DeliveryFormat = 'inCompany' | 'publicCohort' | 'remote';
@@ -93,9 +93,7 @@ const twoDayCurriculum: Module[] = [
   { id: 'assignment-create-skill', day: 1 },
   { id: 'using-mcp-servers', day: 1 },
   { id: 'plugins-caveman-superpowers', day: 1 },
-  { id: 'harnesses', day: 1 },
   { id: 'failure-modes-ai-code', day: 2 },
-  { id: 'test-first-with-agents', day: 2 },
   { id: 'subagents', day: 2 },
   { id: 'hooks-and-quality-gates', day: 2 },
   { id: 'build-first-feature', day: 2 },
