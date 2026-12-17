@@ -10,7 +10,7 @@ import {
 } from '@/data/trainings';
 
 describe('trainings catalogue', () => {
-  it('Basic is a 2-day training with 20 modules split 10 / 10 across two days', () => {
+  it('Basic is a 2-day training with 19 modules split 10 / 9 across two days', () => {
     const basic = trainings.basic;
     expect(basic.durationDays).toBe(2);
     expect(basic.priceEUR).toBe(999);
@@ -33,7 +33,6 @@ describe('trainings catalogue', () => {
       { id: 'hooks-and-quality-gates', day: 2 },
       { id: 'build-first-feature', day: 2 },
       { id: 'building-a-pipeline', day: 2 },
-      { id: 'local-llm', day: 2 },
       { id: 'persistent-memory', day: 2 },
       { id: 'openspec', day: 2 },
       { id: 'regression-and-governance', day: 2 },
@@ -42,7 +41,7 @@ describe('trainings catalogue', () => {
 
     expect(basic.modules).toEqual(expected);
     expect(basic.modules.filter((m) => m.day === 1)).toHaveLength(10);
-    expect(basic.modules.filter((m) => m.day === 2)).toHaveLength(10);
+    expect(basic.modules.filter((m) => m.day === 2)).toHaveLength(9);
   });
 
   it('the 2-day cohorts (pilot, discount-aug-26, basic-nov-26) share the exact Basic curriculum', () => {

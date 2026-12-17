@@ -12,9 +12,8 @@ export type ModuleId =
   | 'assignment-create-skill'
   | 'using-mcp-servers'
   | 'plugins-caveman-superpowers'
-  // 2-day · Day 2 — quality & advanced (10 modules)
+  // 2-day · Day 2 — quality & advanced (9 modules)
   | 'failure-modes-ai-code'
-  | 'local-llm'
   | 'subagents'
   | 'hooks-and-quality-gates'
   | 'build-first-feature'
@@ -33,6 +32,7 @@ export type ModuleId =
   | 'agents-in-sdlc'
   | 'harnesses'
   | 'test-first-with-agents'
+  | 'local-llm'
   | 'context-window-mechanics';
 
 export type DeliveryFormat = 'inCompany' | 'publicCohort' | 'remote';
@@ -98,7 +98,6 @@ const twoDayCurriculum: Module[] = [
   { id: 'hooks-and-quality-gates', day: 2 },
   { id: 'build-first-feature', day: 2 },
   { id: 'building-a-pipeline', day: 2 },
-  { id: 'local-llm', day: 2 },
   { id: 'persistent-memory', day: 2 },
   { id: 'openspec', day: 2 },
   { id: 'regression-and-governance', day: 2 },
