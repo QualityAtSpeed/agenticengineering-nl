@@ -11,10 +11,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const trainingPaths = (Object.keys(trainings) as TrainingId[])
     .filter((id) => isSearchable(id))
     .map((id) => `/trainings/${id}`);
+  // The sitemap is rendered once per build, so this is the moment of the deploy. Content
+  // here changes through deploys (training data, copy); lastmod tells crawlers to fetch
+  // the pages again after one instead of waiting for their own schedule.
+  const lastModified = new Date();
 
   return [...PATHS, ...trainingPaths].flatMap((p) =>
     routing.locales.map((locale) => ({
       url: `${BASE}/${locale}${p}`,
+      lastModified,
       changeFrequency: 'monthly' as const,
       priority: p === '' ? 1.0 : 0.7,
       alternates: {

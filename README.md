@@ -180,6 +180,7 @@ Assistants (ChatGPT, Claude) surface the site through their web-search tools, so
 - `robots.txt` allows all user agents (GPTBot, ClaudeBot, OAI-SearchBot included).
 - `lib/structured-data.ts` builds the homepage schema.org graph: `Organization` + one `Course` per training that has not ended, with a `CourseInstance` (online mode + ISO dates) for any training carrying a `schedule`. Keep this the single source — don't re-inline JSON-LD in pages.
 - `public/llms.txt` gives crawlers a concise overview with deep links.
+- `app/sitemap.ts` gives every entry the build moment as `lastmod`, so after a deploy crawlers see that the pages may have changed and fetch them again.
 
 Out of scope for the repo (one-time, owner-side): submitting the sitemap to Bing Webmaster Tools (ChatGPT leans on Bing) and Google Search Console.
 
