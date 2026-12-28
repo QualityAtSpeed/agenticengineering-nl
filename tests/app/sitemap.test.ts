@@ -53,6 +53,12 @@ describe('sitemap', () => {
     }
   });
 
+  it('gives every entry the moment the sitemap is built as lastModified', () => {
+    for (const entry of sitemap()) {
+      expect(entry.lastModified, entry.url).toEqual(NOW);
+    }
+  });
+
   it('lists the FAQ page in both locales', () => {
     expect(urls()).toContain('https://agenticengineering.nl/nl/faq');
     expect(urls()).toContain('https://agenticengineering.nl/en/faq');
